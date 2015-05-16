@@ -6,8 +6,8 @@ Route::get('sync-comments', function(){
 // this is your disqus secret key
 $secret_key = 'yoursecretkey';
 
-// create new instance of DisqusAPI
-$disqus = new DisqusAPI($secret_key);
+// create new instance of Disqus API
+$disqus = new Disqus($secret_key);
 
 // uncomment if you have trouble with secure connections
 //$disqus->setSecure(false);

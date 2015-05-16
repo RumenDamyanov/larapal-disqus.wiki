@@ -58,7 +58,7 @@ do
        );
 
       // NOTE: you need appropriated db structure
-      DB::table('comments')->insert($data);
+      \DB::table('comments')->insert($data);
 
       $n++;
 

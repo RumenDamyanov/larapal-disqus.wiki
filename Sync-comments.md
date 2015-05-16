@@ -1,4 +1,4 @@
-#### Example: How to sync comments from Disqus to your local database
+#### How to sync comments from Disqus to your local DB
 
 ```php
 Route::get('sync-comments', function(){
